@@ -6,7 +6,7 @@
 
 **Battery Pack Architect** is a free, open-source, browser-based tool for designing, visualizing, and **simulating** custom battery packs in 3D.
 
-**[🚀 Launch Live Tool](https://lmf5000.github.io/battery-pack-architect/)**
+**[🚀 Launch Live Tool](https://glaucoqs.github.io/battery-pack-architect/)**
 
 ---
 
